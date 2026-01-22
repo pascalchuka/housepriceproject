@@ -1,0 +1,6 @@
+Name: ifezue pascal chuka
+Matric Number: 22CH032018
+Machine Learning Algorithm Used: Linear Regression
+Model Persistence Method: Pickle
+Live URL: https://houseprice-project-aypc.onrender.com
+GitHub Repository: https://github.com/pascalchuka/HousePrice_Project
